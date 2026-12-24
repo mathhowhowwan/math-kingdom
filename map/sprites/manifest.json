@@ -1,0 +1,128 @@
+{
+  "buildings": {
+    "farm": {
+      "1": {
+        "src": "/map/sprites/farm-1.png",
+        "w": 145,
+        "h": 134
+      },
+      "2": {
+        "src": "/map/sprites/farm-2.png",
+        "w": 191,
+        "h": 164
+      },
+      "3": {
+        "src": "/map/sprites/farm-3.png",
+        "w": 241,
+        "h": 256
+      }
+    },
+    "house": {
+      "1": {
+        "src": "/map/sprites/house-1.png",
+        "w": 173,
+        "h": 155
+      },
+      "2": {
+        "src": "/map/sprites/house-2.png",
+        "w": 232,
+        "h": 201
+      },
+      "3": {
+        "src": "/map/sprites/house-3.png",
+        "w": 304,
+        "h": 256
+      }
+    },
+    "academy": {
+      "1": {
+        "src": "/map/sprites/academy-1.png",
+        "w": 128,
+        "h": 124
+      },
+      "2": {
+        "src": "/map/sprites/academy-2.png",
+        "w": 172,
+        "h": 173
+      },
+      "3": {
+        "src": "/map/sprites/academy-3.png",
+        "w": 220,
+        "h": 256
+      }
+    },
+    "workshop": {
+      "1": {
+        "src": "/map/sprites/workshop-1.png",
+        "w": 113,
+        "h": 125
+      },
+      "2": {
+        "src": "/map/sprites/workshop-2.png",
+        "w": 162,
+        "h": 201
+      },
+      "3": {
+        "src": "/map/sprites/workshop-3.png",
+        "w": 219,
+        "h": 256
+      }
+    },
+    "watchtower": {
+      "1": {
+        "src": "/map/sprites/watchtower-1.png",
+        "w": 106,
+        "h": 122
+      },
+      "2": {
+        "src": "/map/sprites/watchtower-2.png",
+        "w": 118,
+        "h": 193
+      },
+      "3": {
+        "src": "/map/sprites/watchtower-3.png",
+        "w": 141,
+        "h": 256
+      }
+    },
+    "castle": {
+      "1": {
+        "src": "/map/sprites/castle-1.png",
+        "w": 158,
+        "h": 140
+      },
+      "2": {
+        "src": "/map/sprites/castle-2.png",
+        "w": 187,
+        "h": 193
+      },
+      "3": {
+        "src": "/map/sprites/castle-3.png",
+        "w": 266,
+        "h": 256
+      }
+    },
+    "institute": {
+      "1": {
+        "src": "/map/sprites/institute-1.png",
+        "w": 125,
+        "h": 135
+      },
+      "2": {
+        "src": "/map/sprites/institute-2.png",
+        "w": 167,
+        "h": 195
+      },
+      "3": {
+        "src": "/map/sprites/institute-3.png",
+        "w": 222,
+        "h": 256
+      }
+    }
+  },
+  "fog": {
+    "src": "/map/sprites/fog.png",
+    "w": 384,
+    "h": 292
+  }
+}
